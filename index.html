@@ -769,7 +769,7 @@ async function boot(){
  try{
   const get=async u=>{const r=await fetch(u);if(!r.ok)throw Error('Не загрузился файл '+u);return r.arrayBuffer()};
   // SITE: картинка лежит на хостинге частями, имена частей подставляет site.py
-  const S=typeof SITE==='object'?SITE:{},pic=async(v,u,p,k)=>{const i=new Image();i.src=URL.createObjectURL(new Blob(v?[unraw(v)]:await Promise.all((S[k]||[u]).map(get)),{type:'image/'+u.split('.')[1]}));try{await i.decode()}catch{throw Error('Браузер не смог открыть графику. Обновите его: нужен свежий Chrome, Firefox или Safari 16.4.')}step(p);return i};
+  const S=typeof SITE==='object'?SITE:{},pic=async(v,u,p,k)=>{const i=new Image(),ok=new Promise((f,e)=>{i.onload=f;i.onerror=e});i.src=URL.createObjectURL(new Blob(v?[unraw(v)]:await Promise.all((S[k]||[u]).map(get)),{type:'image/'+u.split('.')[1]}));try{await ok}catch{throw Error('Браузер не смог открыть графику. Обновите его: нужен свежий Chrome, Firefox или Safari 16.4.')}step(p);return i};
   const R=typeof RAW==='object'?RAW:{},all=[pic(R.c,'atlas-c.'+ATLAS_F,55,'c'),pic(R.a,'atlas-a.'+ATLAS_F,45,'a'),pic(R.m,'map.'+MAP_F,35,'m')];
   const gz=Uint8Array.from(atob(WASM_B64),c=>c.charCodeAt(0)),bin=await new Response(new Blob([gz]).stream().pipeThrough(new DecompressionStream('gzip'))).arrayBuffer();step(12);
   const m=await WebAssembly.instantiate(bin,{});W=m.instance.exports;MEM=W.memory;for(let i=0;i<64;i++){const a=I32(W.creep(i),11);CR.push({tier:a[0],cost:a[1]/10,inc:a[2]/10,hp:a[3],speed:a[4],armor:a[5],flags:a[6],lives:a[7],open:a[8],cap:a[9],bounty:a[10]})}
@@ -949,7 +949,7 @@ function key(e){if(e.target.tagName==='INPUT')return;keys[e.key]=true;if(e.key==
  if(!playing()||!$('pause').hidden||e.metaKey||e.ctrlKey)return;const k=c.startsWith('Key')?KEYS.indexOf(c[3]):-1;if(k>=0){if(!e.repeat||tier===0)send(k,e.shiftKey);return}
  if(c==='KeyB'&&!e.repeat)build(!G.build);else if(/^Digit[1-9]$/.test(c)&&G.sels.length){if(!e.repeat)upg(+c[5])}else if(c==='KeyV'&&G.sels.length){if(!e.repeat)sellAll()}
  else if(c==='KeyZ')pickTier(tier-1);else if(c==='KeyX')pickTier(tier+1);else if(c==='KeyC'){const p=me();if(p.tier<3)unlock()}}
-function ready(){const h=location.hash.match(/^#r-(.{2,60})$/);if(h){let c=h[1];try{c=decodeURIComponent(c)}catch{}c=c.slice(0,16).toLowerCase();$('iCode').value=c;room(false,c,true)}}
+function ready(){const h=location.hash.match(/^#r-(.{1,400})$/);if(h){let c=h[1];try{c=decodeURIComponent(c)}catch{}c=c.slice(0,16).toLowerCase();$('iCode').value=c;room(false,c,true)}}
 return{init,match,tick,select,selectMany,build,event,finish,ready,quality(a){labels();if(a)toast('Графика переключена на более быструю')},wait(m){waitMsg=m}}})();
 boot();
 </script>
