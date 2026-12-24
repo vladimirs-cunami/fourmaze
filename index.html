@@ -43,6 +43,7 @@ svg{display:block}.st{fill:none;stroke:currentColor;stroke-width:1.8;stroke-line
 .btn:disabled{opacity:.5;pointer-events:none}
 input{height:44px;border-radius:13px;border:1px solid var(--ln);background:rgba(255,255,255,.10);padding:0 14px;min-width:0;user-select:text;-webkit-user-select:text}input::placeholder{color:var(--t2)}input:focus{outline:none;border-color:var(--a)}
 .seg{display:inline-flex;padding:4px;border-radius:14px;background:rgba(16,24,48,.30);border:1px solid var(--ln)}.seg button{min-height:38px;padding:0 16px;border-radius:10px;color:var(--t2);font-weight:600;transition:.18s}.seg button:hover{color:var(--t)}.seg button.on{background:rgba(255,255,255,.13);color:var(--t);box-shadow:inset 0 1px 0 rgba(255,255,255,.12)}
+.rng{display:flex;align-items:center;gap:14px;min-height:44px;padding:0 18px;border-radius:13px;font-weight:650;background:var(--gl2);border:1px solid var(--ln)}.rng input{flex:1;height:22px;padding:0;border:0;background:none;accent-color:var(--a)}
 /* загрузка */
 #load{position:fixed;inset:0;z-index:60;display:grid;place-content:center;justify-items:center;gap:14px;text-align:center;padding:24px;background:radial-gradient(90% 80% at 50% 36%,#8fb0dc,#46618f 75%)}
 #load h1{font-size:44px;background:linear-gradient(100deg,#ffe0a0,#ff8a4a);-webkit-background-clip:text;background-clip:text;color:transparent}#load span{color:var(--t2);max-width:420px}
@@ -217,7 +218,7 @@ input{height:44px;border-radius:13px;border:1px solid var(--ln);background:rgba(
 </div></section>
 
 <section id="end" class="sheet" hidden></section>
-<section id="pause" class="sheet small" hidden><div class="in"><h2>Пауза</h2><div class="col"><button class="btn main" data-close>Продолжить</button><button class="btn" id="bHelp2">Как играть</button><button class="btn" id="bSnd">Звук</button><button class="btn" id="bMus">Музыка</button><button class="btn" id="bVox">Голос</button><button class="btn" id="bQual2">Графика</button><button class="btn bad" id="bQuit">Сдаться и выйти</button></div></div></section>
+<section id="pause" class="sheet small" hidden><div class="in"><h2>Пауза</h2><div class="col"><button class="btn main" data-close>Продолжить</button><button class="btn" id="bHelp2">Как играть</button><button class="btn" id="bSnd">Звук</button><button class="btn" id="bMus">Музыка</button><button class="btn" id="bVox">Голос</button><button class="btn" id="bQual2">Графика</button><label class="rng">Яркость<input type="range" id="iBr" min="-2" max="4" step="1"></label><button class="btn bad" id="bQuit">Сдаться и выйти</button></div></div></section>
 
 <div id="hud" hidden>
   <div id="eco" class="glass">
@@ -238,7 +239,7 @@ input{height:44px;border-radius:13px;border:1px solid var(--ln);background:rgba(
     <div class="card glass" id="ccard"><div class="tiers"><div id="tiers"></div><div class="auto" id="auto"></div></div><div class="crw"><div class="cr" id="crs"></div><div class="lockv" id="lockv" hidden></div></div></div>
   </div>
 </div>
-<script>const SITE={v:'6463c369',g:'279825a0',s:'b910dc5c'};</script><script>
+<script>const SITE={v:'8b3e95f8',g:'279825a0',s:'b910dc5c'};</script><script>
 // Создано tools/units.py
 const CREEPN=[["Чумная крыса","Самая дешёвая, быстро окупается","i"],["Могильный червь","Ползёт медленно, зато живучий","i"],["Костяная рука","Мелкая и юркая","i"],["Упырь","Быстрее многих","n"],["Костяной страж","Медленный и крепкий","p"],["Могильный жук","Боится осадных башен","n"],["Чёрный кот","Самый быстрый на этом этапе","i"],["Болотная жаба","Толстая шкура, прыгает к колодцу","p"],["Череп-паук","Череп на восьми лапах","n"],["Утопленник","Еле идёт, но долго не падает","p"],["Проклятая кукла","Каждый третий удар проходит мимо","i"],["Гробокоп","Яд его не берёт","n"],["Сороконожка","Не поддаётся замедлению","n"],["Тыквоголовый","Взрывается и глушит ближние башни","p"],["Блуждающий огонёк","Временами неуязвим","i"],["Плакальщица","Лечит всех вокруг","n"],["Адский пёс","Ускоряет мобов рядом","n"],["Чумной лекарь","Лечит всех вокруг","i"],["Нетопырь","Летит над башнями","i"],["Ходячий гроб","Крышка поглощает 8 ударов","p"],["Призрак","Временами неуязвим","n"],["Мумия","Яд её не берёт","p"],["Вервольф","Ускоряется, когда ранен","n"],["Склепный скорпион","Крепкий панцирь и ровный шаг","i"],["Горгулья","Каменный летун, медленный и крепкий","p"],["Ведьма","Башни рядом стреляют реже","n"],["Палач","Гора мяса с топором","p"],["Рой мух","Каждый третий удар проходит мимо","i"],["Адский вепрь","Быстрый и в броне","n"],["Склепная гадюка","Раны затягиваются на ходу","i"],["Мёртвая невеста","Погибнув, встаёт ещё раз","n"],["Железная дева","Прикрывает соседей от урона","p"],["Трупная слизь","После смерти делится надвое","n"],["Гарпия","Летит над башнями","i"],["Могильный голем","Не поддаётся замедлению","p"],["Культист","Почти не получает урона от магии","n"],["Мясник","Ускоряется, когда ранен","n"],["Вампир","Раны затягиваются на ходу","i"],["Проклятый рыцарь","Щит поглощает 8 ударов","p"],["Банши","Её крик замедляет башни","n"],["Всадник без головы","Проносится быстрее всех","n"],["Цербер","Ускоряет мобов рядом","n"],["Плачущий ангел","Каменеет и временами неуязвим","p"],["Теневой убийца","Прыгает вперёд сквозь тень","i"],["Мимик","Лопается и глушит ближние башни","n"],["Кадавр","Погибнув, встаёт ещё раз","p"],["Гидра","Три головы, раны затягиваются","p"],["Катафалк","Разбившись, выпускает двух скелетов","n"],["Минотавр","Ускоряется, когда ранен","n"],["Всевидящее око","Взгляд замедляет башни","i"],["Костяной дракон","Летит над башнями","n"],["Лич","Поднимает скелетов","n"],["Собиратель душ","Прыгает вперёд сквозь тень","i"],["Паучиха","Оплетает паутиной ближайшую башню","n"],["Баба-яга","Летит в ступе и лечит всех вокруг","n"],["Адская машина","Броня поглощает 8 ударов","p"],["Падший ангел","Тяжёлый летун","p"],["Колосс плоти","Раны затягиваются на ходу","p"],["Вий","Взгляд отключает ближайшую башню","n"],["Кощей","Бессмертный: погибнув, встаёт ещё раз","n"],["Могильный левиафан","Не поддаётся замедлению","p"],["Демон бездны","Босс. Прорыв стоит двух жизней","p"],["Змей Горыныч","Босс-летун. Прорыв стоит двух жизней","n"],["Чернобог","Владыка тьмы. Прорыв стоит трёх жизней","p"],["Адский рыцарь","Щит поглощает 8 ударов, раненый бежит быстрее","n"],["Чумной владыка","Яд его не берёт, а лопнув, он глушит башни","p"],["Падший серафим","Шесть крыльев и сотня глаз. Летит и лечит","i"],["Морена","Богиня зимы и смерти: башни рядом стынут","n"],["Пожиратель миров","Кольцо зубов на бесконечном теле","p"],["Чёрный феникс","Сгорев, возрождается из пепла","n"],["Матка роя","Оплетает башни, а погибнув, выпускает выводок","p"],["Костяной титан","Прикрывает своих и поднимает мёртвых","p"],["Колесница мёртвых","Мчится и гонит вперёд остальных","i"],["Безликий ужас","Шагает сквозь тень, треть ударов проходит мимо","n"],["Лавовый колосс","Не замедлить, а взрыв глушит башни","p"],["Глубинный ужас","Щупальца тянутся к башням, раны затягиваются","n"],["Архидемон","Босс. Прорыв стоит четырёх жизней","p"],["Дракон Бездны","Босс-летун. Прорыв стоит четырёх жизней","n"],["Леший-исполин","Древний лес идёт. Прорыв стоит пяти жизней","p"],["Сама Смерть","Приходит раз в пять минут. Прорыв стоит восьми жизней","p"]];
 const STAGE=["Кладбище","Склеп","Катакомбы","Бездна","Апокалипсис"];
@@ -448,12 +449,12 @@ const FD=H0+`in vec2 p;out vec4 o;uniform sampler2D m;uniform vec2 d;uniform flo
  if(th>0.){float w=0.;for(int i=0;i<4;i++){vec3 c=min(texture(m,p+(vec2(i&1,i>>1)*2.-1.)*d).rgb*th,vec3(24.));float y=max(c.r,max(c.g,c.b));c*=max(y-1.25,0.)/(y+.30);float q=1./(1.+y*.25);s+=c*q;w+=q;}o=vec4(s/w,1);return;}
  s=texture(m,p).rgb*4.;for(int i=0;i<4;i++)s+=texture(m,p+(vec2(i&1,i>>1)*2.-1.)*d).rgb;o=vec4(s/8.,1);}`;
 const FU=H0+`in vec2 p;out vec4 o;uniform sampler2D m;uniform vec2 d;uniform float g;void main(){vec3 s=(texture(m,p+vec2(-2,0)*d).rgb+texture(m,p+vec2(2,0)*d).rgb+texture(m,p+vec2(0,-2)*d).rgb+texture(m,p+vec2(0,2)*d).rgb)+(texture(m,p+vec2(-1,-1)*d).rgb+texture(m,p+vec2(1,-1)*d).rgb+texture(m,p+vec2(-1,1)*d).rgb+texture(m,p+vec2(1,1)*d).rgb)*2.;o=vec4(s/12.*g,1);}`;
-const FC=H0+NZ+`in vec2 p;out vec4 o;uniform sampler2D m,b;uniform float gw,pain,hurt,sh,tm,iv,xp,ic;
+const FC=H0+NZ+`in vec2 p;out vec4 o;uniform sampler2D m,b;uniform float gw,pain,hurt,sh,tm,iv,xp,ic,br;
 // тон без провала в тени: средние тона остаются как есть, сжимаются только яркие места, краски не выцветают
 vec3 tone(vec3 c){float p=max(c.r,max(c.g,c.b)),S=.74,D=1.-S;if(p<S)return c;float n=1.-D*D/(p+D-S);c*=n/p;return mix(vec3(n),c,1./(.075*(p-n)+1.));}
 void main(){vec2 d=p-.5;float r=dot(d,d),k=pain*pain*(.006+.050*r);vec3 c=pain>.01?vec3(texture(m,p-d*k).r,texture(m,p).g,texture(m,p+d*k).b):texture(m,p).rgb;
  if(sh>0.){vec2 h=1./vec2(textureSize(m,0));vec3 a=texture(m,p+vec2(h.x,0)).rgb,e=texture(m,p-vec2(h.x,0)).rgb,f=texture(m,p+vec2(0,h.y)).rgb,g=texture(m,p-vec2(0,h.y)).rgb,lo=min(c,min(min(a,e),min(f,g))),hi=max(c,max(max(a,e),max(f,g)));c=clamp(c+(c*4.-a-e-f-g)*sh,lo,hi);}
- c*=iv;c+=texture(b,p).rgb*iv*gw;c=tone(max(c*xp,0.));c=pow(c,vec3(1./2.2));
+ c*=iv;c+=texture(b,p).rgb*iv*gw;c=tone(max(c*xp,0.));c=pow(c,vec3(1./(2.2*br)));
  float y=dot(c,vec3(.3,.59,.11));c=mix(vec3(y),c,1.13);c=mix(c,c*c*(3.-2.*c),.22);c+=vec3(-.012,-.002,.020)*(1.-y)*(1.-y);
  c*=1.-.13*smoothstep(.20,.62,r)*(1.-ic);
  if(pain>.01){y=dot(c,vec3(.36,.52,.12));c=mix(c,vec3(y*1.12,y*.52,y*.48),pain*.78)*(1.-pain*.55*smoothstep(.05,.42,r));c.r+=pain*.10*smoothstep(.10,.45,r);}
@@ -488,7 +489,8 @@ function pack(buf,ids,tname,lay0,kind){const v=new DataView(buf),n=v.getUint32(0
  J.m.forEach((m,i)=>{const id=ids(m.n,i);if(id===undefined)return;const an=m.an,st=an?52:20,G=m.g.map(([o,nv,io,ni])=>{const a=gl.createVertexArray();gl.bindVertexArray(a);gl.bindBuffer(gl.ARRAY_BUFFER,vb);const at=(l,s,t,nm,of)=>{gl.enableVertexAttribArray(l);gl.vertexAttribPointer(l,s,t,nm,st,o+of)};at(0,4,gl.SHORT,true,0);let q=8;if(an)for(let h=1;h<7;h++,q+=4)at(h,4,gl.BYTE,true,q);at(7,4,gl.BYTE,true,q);q+=4;if(an){at(8,4,gl.BYTE,true,q);at(9,4,gl.BYTE,true,q+4);q+=8}at(10,2,gl.UNSIGNED_SHORT,true,q);at(11,4,gl.BYTE,true,q+4);
    for(let l=12;l<16;l++){gl.enableVertexAttribArray(l);gl.vertexAttribDivisor(l,1)}gl.bindBuffer(gl.ELEMENT_ARRAY_BUFFER,eb);return{a,io,ni}});MD[id]={...m,G,kind,T:tname,L:lay0+m.l,H:m.hi[2]}});gl.bindVertexArray(null);return J}
 // ---------- экранные буферы ----------
-function target(w,h){const ms=ql>0?Math.min(4,gl.getInternalformatParameter(gl.RENDERBUFFER,HF,gl.SAMPLES)[0]||0):0;if(R&&R.w===w&&R.h===h&&R.ms===ms)return R;if(R){for(const t of R.all){t.x&&gl.deleteTexture(t.x);t.f&&gl.deleteFramebuffer(t.f);t.r&&gl.deleteRenderbuffer(t.r);t.d&&gl.deleteRenderbuffer(t.d)}}
+let MSN=-1;
+function target(w,h){if(MSN<0)MSN=Math.min(4,gl.getInternalformatParameter(gl.RENDERBUFFER,HF,gl.SAMPLES)?.[0]||0);const ms=ql>0?MSN:0;if(R&&R.w===w&&R.h===h&&R.ms===ms)return R;if(R){for(const t of R.all){t.x&&gl.deleteTexture(t.x);t.f&&gl.deleteFramebuffer(t.f);t.r&&gl.deleteRenderbuffer(t.r);t.d&&gl.deleteRenderbuffer(t.d)}}
  const all=[],mk=(a,b,f=HF)=>{const x=tex2(a,b,f,1),g=gl.createFramebuffer();gl.bindFramebuffer(gl.FRAMEBUFFER,g);gl.framebufferTexture2D(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.TEXTURE_2D,x,0);const o={x,f:g,w:a,h:b};all.push(o);return o};
  const main=mk(w,h),d=gl.createRenderbuffer();let M=main;if(ms>1){const f=gl.createFramebuffer(),r=gl.createRenderbuffer();gl.bindRenderbuffer(gl.RENDERBUFFER,r);gl.renderbufferStorageMultisample(gl.RENDERBUFFER,ms,HF,w,h);gl.bindFramebuffer(gl.FRAMEBUFFER,f);gl.framebufferRenderbuffer(gl.FRAMEBUFFER,gl.COLOR_ATTACHMENT0,gl.RENDERBUFFER,r);M={f,r,w,h};all.push(M)}
  gl.bindRenderbuffer(gl.RENDERBUFFER,d);ms>1?gl.renderbufferStorageMultisample(gl.RENDERBUFFER,ms,gl.DEPTH_COMPONENT24,w,h):gl.renderbufferStorage(gl.RENDERBUFFER,gl.DEPTH_COMPONENT24,w,h);gl.bindFramebuffer(gl.FRAMEBUFFER,M.f);gl.framebufferRenderbuffer(gl.FRAMEBUFFER,gl.DEPTH_ATTACHMENT,gl.RENDERBUFFER,d);all.push({d});
@@ -526,28 +528,29 @@ const inview=(x0,y0,x1,y1)=>{const v=GL.vw;return x1>v[0]&&y1>v[1]&&x0<v[2]&&y0<
 function foliage(sh){const p=sh?P.fs:P.fo,u=p.u;gl.useProgram(p.p);common(u,GL.vp);for(const f of GL.fol||[]){if(sh&&!f.sh)continue;const r=GL.o.rc;for(let z=0;z<4;z++){if(r[z]!==f.r)continue;const ox=(z&1)*STX,oy=(z>>1)*STY;gl.uniform2f(u.of,ox,oy);gl.uniform1f(u.wd,f.w);gl.uniform1f(u.S,f.s);gl.bindVertexArray(f.a);gl.bindBuffer(gl.ARRAY_BUFFER,f.b);for(const c of f.c){if(!inview(ox+c.x0-1.5,oy+c.y0-1.5,ox+c.x1+1.5,oy+c.y1+3))continue;const n=Math.ceil(c.n*(f.lod?GL.o.dens:1));if(!n)continue;gl.vertexAttribPointer(12,4,gl.FLOAT,false,32,c.o*32);gl.vertexAttribPointer(13,4,gl.FLOAT,false,32,c.o*32+16);gl.drawElementsInstanced(gl.TRIANGLES,f.ni,gl.UNSIGNED_SHORT,f.io,n)}}}}
 function size(s){const w=Math.max(1,Math.round(cv.clientWidth*s)),h=Math.max(1,Math.round(cv.clientHeight*s));if(cv.width!==w||cv.height!==h){cv.width=w;cv.height=h}}
 const blit=(p,s,d,f)=>{gl.bindFramebuffer(gl.FRAMEBUFFER,d?d.f:null);gl.viewport(0,0,d?d.w:cv.width,d?d.h:cv.height);gl.useProgram(p.p);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D,s.x);gl.uniform1i(p.u.m,0);f(p.u);gl.bindVertexArray(GL.qv);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)};
+const fxat=n0=>{gl.bindBuffer(gl.ARRAY_BUFFER,GL.fb);const s=n0*52;for(const[i,q]of[[1,0],[2,16],[3,32]])gl.vertexAttribPointer(i,4,gl.FLOAT,false,52,s+q);gl.vertexAttribPointer(4,4,gl.UNSIGNED_BYTE,true,52,s+48)};
 // U: list[{m,b,o,n}] модели, fx: Float32Array частиц (13 чисел), nf сколько, nu сколько из них поверх картинки
 function draw(time,o,units,props,fx,nf,nu){GL.t=time%3600;GL.o=o;const w=cv.width,h=cv.height,B=target(w,h);ql=o.q;drawInst.t=null;
- {let a=1e9,b=1e9,c=-1e9,d=-1e9;for(const[x,y]of[[-1,-1],[1,-1],[-1,1],[1,1]])for(const z of[0,3]){const q=ray(x,y,z);a=Math.min(a,q[0]);c=Math.max(c,q[0]);b=Math.min(b,q[1]);d=Math.max(d,q[1])}GL.vw=[a,b,c,d];const k=[a-2,b-2,1/(c-a+4),1/(d-b+4)];GL.lw=k}
+ {let a=1e9,b=1e9,c=-1e9,d=-1e9;for(const[x,y]of[[-1,-1],[1,-1],[-1,1],[1,1]])for(const z of[0,3]){const q=ray(x,y,z);a=Math.min(a,q[0]);c=Math.max(c,q[0]);b=Math.min(b,q[1]);d=Math.max(d,q[1])}GL.vw=[a,b,c,d];const see=[0,1,2,3].map(z=>inview((z&1)*STX-7,(z>>1)*STY-7,(z&1)*STX+ZW+8,(z>>1)*STY+ZH+9));props=props.filter(g=>see[g.z]);const k=[a-2,b-2,1/(c-a+4),1/(d-b+4)];GL.lw=k}
  gl.bindBuffer(gl.ARRAY_BUFFER,GL.fb);const by=(nf+nu)*52;if(by>fsz){fsz=by*1.5|0;gl.bufferData(gl.ARRAY_BUFFER,fsz,gl.DYNAMIC_DRAW)}if(by)gl.bufferSubData(gl.ARRAY_BUFFER,0,fx,0,(nf+nu)*13);
  gl.disable(gl.BLEND);gl.enable(gl.DEPTH_TEST);gl.depthFunc(gl.LEQUAL);gl.depthMask(true);gl.disable(gl.CULL_FACE);gl.frontFace(gl.CW);
  for(let i=0;i<8;i++){gl.activeTexture(gl.TEXTURE0+i);gl.bindTexture(gl.TEXTURE_2D,null)}
  // тени
  GL.sh=o.q>0;GL.sm=new Float32Array(16);if(GL.sh){const S=shmap(o.q>1?2048:1024);GL.sm=sunbox(S.n);GL.vp=clipM(GL.sm);gl.bindFramebuffer(gl.FRAMEBUFFER,S.f);gl.viewport(0,0,S.n,S.n);gl.clear(gl.DEPTH_BUFFER_BIT);gl.enable(gl.POLYGON_OFFSET_FILL);gl.polygonOffset(1.6,3);terrain(true);drawInst(units,true,1);drawInst(props,true,1);foliage(true);gl.disable(gl.POLYGON_OFFSET_FILL)}
  // живой свет
- const L=B.li;gl.bindFramebuffer(gl.FRAMEBUFFER,L.f);gl.viewport(0,0,L.w,L.h);gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT);gl.disable(gl.DEPTH_TEST);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);if(nf){const p=P.li;gl.useProgram(p.p);gl.uniform4fv(p.u.lW,GL.lw);gl.uniform1f(p.u.ls,o.lamp??1.6);gl.bindVertexArray(GL.fv);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,nf)}
+ const L=B.li;gl.bindFramebuffer(gl.FRAMEBUFFER,L.f);gl.viewport(0,0,L.w,L.h);gl.clearColor(0,0,0,1);gl.clear(gl.COLOR_BUFFER_BIT);gl.disable(gl.DEPTH_TEST);gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);if(nf){const p=P.li;gl.useProgram(p.p);gl.uniform4fv(p.u.lW,GL.lw);gl.uniform1f(p.u.ls,o.lamp??1.15);gl.bindVertexArray(GL.fv);fxat(0);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,nf)}
  gl.activeTexture(gl.TEXTURE7);gl.bindTexture(gl.TEXTURE_2D,L.x);gl.activeTexture(gl.TEXTURE6);gl.bindTexture(gl.TEXTURE_2D,GL.sh?SM.x:null);
  // кадр
  GL.vp=C.VP;gl.bindFramebuffer(gl.FRAMEBUFFER,B.M.f);gl.viewport(0,0,w,h);gl.clearColor(0,0,0,o.icon?0:1);gl.clear(gl.COLOR_BUFFER_BIT|gl.DEPTH_BUFFER_BIT);gl.disable(gl.BLEND);gl.enable(gl.DEPTH_TEST);
  if(B.ms>1)gl.enable(gl.SAMPLE_ALPHA_TO_COVERAGE);drawInst(units,false,o.lod);drawInst(props,false,o.lod);gl.disable(gl.SAMPLE_ALPHA_TO_COVERAGE);foliage(false);terrain(false);
  if(!o.icon){const p=P.ab,u=p.u;gl.useProgram(p.p);common(u,C.VP);gl.uniformMatrix4fv(u.VI,false,C.VI);gl.uniform4iv(u.rc,o.rc);gl.uniform3fv(u.HCs,o.hots);gl.bindVertexArray(GL.qv);gl.drawArrays(gl.TRIANGLE_STRIP,0,4)}
- gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);const fxp=(n0,n,ui)=>{if(!n)return;const p=P.fx,u=p.u;gl.useProgram(p.p);gl.uniformMatrix4fv(u.VP,false,C.VP);gl.uniform3f(u.cu,C.ux,C.uy,C.uz);gl.uniform2f(u.pj,C.A,C.B);gl.uniform1f(u.tm,GL.t);gl.uniform1f(u.HS,HS);gl.uniform1f(u.ui,ui);gl.uniform3fv(u.amb,o.amb||[.6,.6,.6]);gl.uniform1i(u.x,0);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D_ARRAY,TX.fx?TX.fx.x:null);gl.bindVertexArray(GL.fv);gl.bindBuffer(gl.ARRAY_BUFFER,GL.fb);const s=n0*52;for(const[i,q]of[[1,0],[2,16],[3,32]])gl.vertexAttribPointer(i,4,gl.FLOAT,false,52,s+q);gl.vertexAttribPointer(4,4,gl.UNSIGNED_BYTE,true,52,s+48);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,n)};
+ gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);gl.depthMask(false);const fxp=(n0,n,ui)=>{if(!n)return;const p=P.fx,u=p.u;gl.useProgram(p.p);gl.uniformMatrix4fv(u.VP,false,C.VP);gl.uniform3f(u.cu,C.ux,C.uy,C.uz);gl.uniform2f(u.pj,C.A,C.B);gl.uniform1f(u.tm,GL.t);gl.uniform1f(u.HS,HS);gl.uniform1f(u.ui,ui);gl.uniform3fv(u.amb,o.amb||[.6,.6,.6]);gl.uniform1i(u.x,0);gl.activeTexture(gl.TEXTURE0);gl.bindTexture(gl.TEXTURE_2D_ARRAY,TX.fx?TX.fx.x:null);gl.bindVertexArray(GL.fv);fxat(n0);gl.drawArraysInstanced(gl.TRIANGLE_STRIP,0,4,n)};
  fxp(0,nf,0);gl.depthMask(true);gl.disable(gl.DEPTH_TEST);gl.disable(gl.BLEND);
  if(B.ms>1){gl.bindFramebuffer(gl.READ_FRAMEBUFFER,B.M.f);gl.bindFramebuffer(gl.DRAW_FRAMEBUFFER,B.main.f);gl.blitFramebuffer(0,0,w,h,0,0,w,h,gl.COLOR_BUFFER_BIT,gl.NEAREST)}
  // свечение: шесть уменьшений и обратно
  const N=o.q>0?6:0;for(let i=0;i<N;i++){const s=i?B.B[i-1]:B.main,d=B.B[i];blit(P.dn,s,d,u=>{gl.uniform2f(u.d,1/s.w,1/s.h);gl.uniform1f(u.th,i?0:1/HS)})}
  gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE);for(let i=N-1;i>0;i--){const s=B.B[i],d=B.B[i-1];blit(P.up,s,d,u=>{gl.uniform2f(u.d,.5/s.w,.5/s.h);gl.uniform1f(u.g,.86)})}gl.disable(gl.BLEND);
- blit(P.cm,B.main,o.icon||null,u=>{gl.uniform1f(u.ic,o.icon?1:0);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,B.B[0].x);gl.uniform1i(u.b,1);gl.uniform1f(u.gw,N?(o.glow??.20)*HS:0);gl.uniform1f(u.pain,o.pain||0);gl.uniform1f(u.hurt,o.hurt||0);gl.uniform1f(u.sh,o.sharp||0);gl.uniform1f(u.tm,GL.t);gl.uniform1f(u.iv,1/HS);gl.uniform1f(u.xp,o.xp??1);gl.activeTexture(gl.TEXTURE0)});
+ blit(P.cm,B.main,o.icon||null,u=>{gl.uniform1f(u.ic,o.icon?1:0);gl.uniform1f(u.br,o.bright||1);gl.activeTexture(gl.TEXTURE1);gl.bindTexture(gl.TEXTURE_2D,B.B[0].x);gl.uniform1i(u.b,1);gl.uniform1f(u.gw,N?(o.glow??.20)*HS:0);gl.uniform1f(u.pain,o.pain||0);gl.uniform1f(u.hurt,o.hurt||0);gl.uniform1f(u.sh,o.sharp||0);gl.uniform1f(u.tm,GL.t);gl.uniform1f(u.iv,1/HS);gl.uniform1f(u.xp,o.xp??1);gl.activeTexture(gl.TEXTURE0)});
  // полоски здоровья, числа, рамки: поверх обработанной картинки, чтобы цвета были точными
  gl.enable(gl.BLEND);gl.blendFunc(gl.ONE,gl.ONE_MINUS_SRC_ALPHA);fxp(nf,nu,1);gl.disable(gl.BLEND);gl.activeTexture(gl.TEXTURE0)}
 return{init,size,draw,layers,layer,fxTex,pack,tex2,camset,ray,proj,MD,TX,TR,C,vw:[-9,-9,999,999],get gl(){return gl},get ext(){return ex}}})();
@@ -958,7 +961,7 @@ const $=i=>document.getElementById(i);
 const Q=new URLSearchParams(location.search);
 let W=null,MEM=null; // экспорт ядра
 const store={get(k,d){try{const v=localStorage.getItem('fm_'+k);return v===null?d:JSON.parse(v)}catch{return d}},set(k,v){try{localStorage.setItem('fm_'+k,JSON.stringify(v))}catch{}}};
-const G={mode:'demo',me:-1,team:0,seats:[],seed:1,speed:1,log:[],acc:0,over:false,sels:[],build:false,grid:0,t:0,hist:[],replay:null,ri:0,path:false,race:store.get('race',0),two:store.get('two',2),diff:store.get('diff',2),q:store.get('q',2),name:store.get('name','Игрок')};
+const G={mode:'demo',me:-1,team:0,seats:[],seed:1,speed:1,log:[],acc:0,over:false,sels:[],build:false,grid:0,t:0,hist:[],replay:null,ri:0,path:false,race:store.get('race',0),two:store.get('two',2),diff:store.get('diff',2),q:store.get('q',2),name:store.get('name','Игрок'),br:store.get('br',0)};
 // z: точек экрана на клетку в середине кадра
 const cam={x:17,y:14,z:22,tx:17,ty:14,tz:22};
 const hexv=(c,k=1)=>[1,3,5].map(i=>parseInt(c.slice(i,i+2),16)/255*k);
@@ -1091,7 +1094,7 @@ let bgT=0;setInterval(()=>{const n=performance.now(),d=n-bgT;bgT=n;if(document.h
 function setQ(q){G.q=q;store.set('q',q);W.quality(q);UI.quality();Object.assign(AU,{k:1,ef:0,hold:2000,try:null,pause:0,fails:0,good:0,up:0})}
 // Свет каждого острова: солнце, небо, отсвет земли, контур, бездна
 const SKY=[[[2.35,1.98,1.46],[.46,.54,.68],[.36,.31,.23],[.9,.75,.5],[.40,.58,.84]],
- [[2.70,2.55,1.70],[.58,.70,.56],[.38,.44,.24],[.6,1.0,.4],[.36,.60,.44]],
+ [[3.00,2.80,1.95],[.74,.86,.70],[.46,.52,.30],[.6,1.0,.4],[.42,.68,.52]],
  [[1.95,2.20,2.70],[.50,.62,.88],[.30,.35,.46],[.5,.75,1.3],[.34,.48,.84]],
  [[2.70,1.90,1.42],[.60,.44,.45],[.56,.28,.18],[1.3,.55,.28],[.74,.36,.24]]];
 const HOT=[[1,.70,.20],[.22,1,.05],[.12,.52,1],[1,.20,.025]];
@@ -1119,7 +1122,7 @@ function paint(dt){
  SND.hear(cam.x,cam.y,innerWidth/cam.z/2);storm(dt);
  for(let z=0;z<4;z++){const r=Math.max(0,LAND.rc[z]);SKY[r].forEach((c,i)=>RLf.set(c,(z*5+i)*3));HOTS.set(HOT[r],z*3)}
  const d=DRAW.go(n),e=G.q-AU.ef;
- GL.draw(G.t,{q:e,lod:cam.z*scale()<30?1:0,RL:RLf,dead,rc:LAND.rc,hot:HOT,hots:HOTS,mine:G.me>=0?G.team:-1,team:teamRGB,px:1/(cam.z*scale()),dens:Math.max(.25,Math.min(1,cam.z*scale()/34))*[.4,.7,1][e],grid:G.grid,flash:FX.fl,hurt:FX.hurt,pain:FX.pain,sharp:e>1?.16:0,glow:.18,xp:.80},d.L,LAND.list,d.fx,d.nf,d.nu);G.n=d.nf}
+ GL.draw(G.t,{q:e,lod:cam.z*scale()<30?1:0,RL:RLf,dead,rc:LAND.rc,hot:HOT,hots:HOTS,mine:G.me>=0?G.team:-1,team:teamRGB,px:1/(cam.z*scale()),dens:Math.max(.25,Math.min(1,cam.z*scale()/34))*[.4,.7,1][e],grid:G.grid,flash:FX.fl,hurt:FX.hurt,pain:FX.pain,sharp:e>1?.16:0,glow:.18,xp:.86,bright:1.04*Math.pow(1.13,G.br)},d.L,LAND.list,d.fx,d.nf,d.nu);G.n=d.nf}
 // гроза: редкая мягкая вспышка и гром. Страх: чем меньше жизней, тем краснее края и громче сердце
 const FX={fl:0,next:9,seq:[],hurt:0,hit:0,calm:matchMedia('(prefers-reduced-motion: reduce)').matches};
 function storm(dt){
@@ -1204,7 +1207,7 @@ function init(){
  $('bHelp').onclick=()=>{back=null;sheet('help')};$('bHelp2').onclick=()=>{back='pause';sheet('help')};
  const snd=()=>{SND.start();SND.set(!SND.on,SND.music);store.set('snd',[SND.on,SND.music]);labels()},mus=()=>{SND.start();SND.set(SND.on,!SND.music);store.set('snd',[SND.on,SND.music]);labels()};
  const s=store.get('snd',[true,true]);SND.set(s[0],s[1]);$('bSnd').onclick=$('bSnd2').onclick=$('bMute').onclick=snd;$('bMus').onclick=mus;$('bVox').onclick=()=>{VOX.on=!VOX.on;store.set("vox4",VOX.on);labels()};VOX.on=store.get("vox4",!!VOX.good);$('bQual').onclick=$('bQual2').onclick=()=>setQ((G.q+2)%3);
- $('bMenu').onclick=()=>sheet('pause');$('bQuit').onclick=()=>{if(playing())issue(10);if(G.mode==='net')NET.leave();toMenu()};
+ $('iBr').value=G.br;$('iBr').oninput=e=>{G.br=+e.target.value;store.set('br',G.br)};$('bMenu').onclick=()=>sheet('pause');$('bQuit').onclick=()=>{if(playing())issue(10);if(G.mode==='net')NET.leave();toMenu()};
  $('bSpeed').onclick=()=>{const v=G.mode==='replay'?[1,2,4,8]:[1,2,3];G.speed=v[(v.indexOf(G.speed)+1)%v.length];$('bSpeed').textContent='×'+G.speed};
  $('bPath').onclick=()=>{G.path=!G.path;$('bPath').className=G.path?'on':''};
  document.querySelectorAll('.sw button').forEach(b=>b.onclick=()=>{SND.play(20);tab(b.dataset.v)});
