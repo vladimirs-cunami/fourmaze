@@ -1,0 +1,204 @@
+Fourmaze: авторы и лицензии взятого из открытых собраний
+Fourmaze: authors and licences of everything taken from open collections
+
+Строка: файл в игре | исходное название и файл | автор | лицензия | собрание
+Line: file in the game | original title and file | author | licence | collection
+
+
+МУЗЫКА / MUSIC
+Что изменено (30.12.2026): срезано вступление или конец, выровнена громкость, чуть смягчён верх, пересохранено в mp3. Изменённые записи распространяются на тех же условиях, что и исходные.
+Changes (30 Dec 2026): intro or ending trimmed, loudness evened out, top end softened, re-encoded to mp3. The changed recordings are shared under the same licences as the originals.
+
+Creative Commons Attribution-ShareAlike
+snd/t_return.mp3 | Return to Wesnoth, data/core/music/return_to_wesnoth.ogg | Mattias Westlund | CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ | The Battle for Wesnoth, https://github.com/wesnoth/wesnoth
+snd/t_siege.mp3 | Undead Siege, data/core/music/undead_siege.ogg | Tomek Szczęsny (mctom) | CC BY-SA 4.0, https://creativecommons.org/licenses/by-sa/4.0/ | The Battle for Wesnoth, https://github.com/wesnoth/wesnoth
+
+GNU General Public License, версия 2 или новее / version 2 or later, https://www.gnu.org/licenses/old-licenses/gpl-2.0.html
+Полный текст рядом, в GPL-2.0.txt / the full text is next to this file, GPL-2.0.txt
+Исходные записи в полном виде лежат в собрании по адресу справа / the unmodified recordings are in the collection linked on the right
+snd/t_north.mp3 | Legends of the North, data/core/music/legends_of_the_north.ogg | Mattias Westlund | GPL v2+ | The Battle for Wesnoth, https://github.com/wesnoth/wesnoth
+snd/t_king.mp3 | The King is Dead, data/core/music/the_king_is_dead.ogg | Mattias Westlund | GPL v2+ | The Battle for Wesnoth, https://github.com/wesnoth/wesnoth
+
+
+ЗВУКИ / SOUND EFFECTS
+Эффекты собраны из этих записей: вырезаны, изменены по высоте и наложены друг на друга (tools/snd/live.py). Each effect is a cut, re-pitched and layered mix of the recordings below.
+В одном эффекте не складываются записи под GPL и под CC BY-SA: эффект идёт под лицензией своих записей. Every effect is licensed under the licence of its recordings.
+Полные списки авторов: https://github.com/flareteam/flare-game/wiki/Credits, https://github.com/MegaGlest/megaglest-data/blob/HEAD/docs/AUTHORS.data.txt, https://github.com/wesnoth/wesnoth/blob/HEAD/copyrights.csv
+Лицензии: GPL v2+ https://www.gnu.org/licenses/old-licenses/gpl-2.0.html, CC BY-SA 3.0 https://creativecommons.org/licenses/by-sa/3.0/, CC BY-SA 4.0 https://creativecommons.org/licenses/by-sa/4.0/, CC0 https://creativecommons.org/publicdomain/zero/1.0/
+Прочие звуки: набор Wyzowl (CC0), Freedoom (BSD), инструменты MuseScore General (MIT) и собственный синтез.
+Строка: в какие звуки вошла; автор; лицензия; где лежит запись.
+
+Battle for Wesnoth, https://github.com/wesnoth/wesnoth
+k6, roar6; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/campaigns/Under_the_Burning_Suns/sounds/tauroch-hit-1.ogg
+s38, s64, s68, c31, hit3, c61, c62, c63, hit6; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/axe.ogg
+bat; Richard Kettering (Jetrel), Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/bat-flapping.wav
+bat; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/bat-hit-2.ogg
+s31, s61; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/bow.ogg
+s36, e3, met, s610, e6, c63, roar6, dragon, demon; Richard Kettering (Jetrel); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/cave-in.ogg
+s65, back6, z32; Leonardo Magno Sampaio (leorock116); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/club-miss.ogg
+s60, s60b, s60c, s64, s66, s68, s610, e6, back6, u6, c61, c62, c63, hit6, stump; Leonardo Magno Sampaio (leorock116); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/club.ogg
+s31; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/crossbow-fire-miss.ogg
+s30, s30b, s30c, s31, s33, s61; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/crossbow.ogg
+s310, g3, k3, roar3, dragon, demon; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/drake-die.ogg
+s39; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/drake-hit-1.ogg
+z33, roar3; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/drake-hit-2.ogg
+roar6; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/drake-hit-3.ogg
+back6; Richard Kettering (Jetrel), Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/entangle.wav
+s32, s36, s310, e3, met, rain, s610, e6, c33, g3, roar3, demon; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/explosion.ogg
+s30, s36, s310, met, rain, s65, z32, c31, hit3; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/flame-big-miss.ogg
+s30c, s35, s39, s310, e3, rain, u3, c33, g3, k3; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/flame-big.ogg
+g3; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/fuse.ogg
+dragon; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/gryphon-die-1.ogg
+s38, s64, s68, z61, z62; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/hatchet.wav
+s67, g6; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/horn-signals/horn-7.ogg
+s34; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/knife.ogg
+lich; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/lich-die.ogg
+s69; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/lightning.ogg
+z31; Leonardo Magno Sampaio (leorock116); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/mace-miss.ogg
+s38, u3, s64, c31, c33, hit3; Leonardo Magno Sampaio (leorock116); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/mace.ogg
+wraith; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/magic-dark.ogg
+s66, z63; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/miss-1.ogg
+s66, z33; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/miss-2.ogg
+s66; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/miss-3.ogg
+ogre, slime; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/mud-fist.ogg
+s32, s63; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/mud-glob.ogg
+k6, roar6; Corey Woodworth (woodwizzle); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/ogre-die-2.ogg
+s610, u6, g6; Corey Woodworth (woodwizzle); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/ogre-hit-1.ogg
+u6, g6; Corey Woodworth (woodwizzle); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/ogre-hit-3.ogg
+g6; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/orc-hit-1.ogg
+u6, c63, g6; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/orc-hit-2.ogg
+u6, g6; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/orc-hit-3.ogg
+s610, u6, g6; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/orc-hit-4.ogg
+z63; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/orc-small-hit-1.ogg
+rain; Scott Klempner; GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/rumble.ogg
+guard; chessmaty; GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/skeleton-big-die.ogg
+lich; chessmaty; GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/skeleton-die-1.ogg
+guard; chessmaty; GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/skeleton-hit-2.ogg
+s61; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/spear-miss.ogg
+s68, c32, ghoul; J.W. Bjerk (Eleazar), Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/squishy-hit.wav
+s34, s38, s64, c61, hit6; J.W. Bjerk (Eleazar), Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/squishy-strike.wav
+s66; Leonardo Magno Sampaio (leorock116); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/staff.ogg
+s34, c32; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/sword-1.ogg
+s60; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/throw-1.wav
+s60c; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/throw-2.wav
+s60b; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/throw-3.wav
+s61; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/throw-4.wav
+s36, s310; Richard Kettering (Jetrel); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/thunderstick.ogg
+z31, z33; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/torch-miss.ogg
+s30b, s39, met, s65, c32, g3, roar3; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/torch.ogg
+roar3, k6, roar6, ogre; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/troll-die-1.ogg
+u6, g6; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/troll-hit-1.ogg
+wraith; J.W. Bjerk (Eleazar); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/wail-long.wav
+hound; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/wolf-die-2.ogg
+werewolf; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/wolf-die-3.ogg
+roar3, werewolf; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/wolf-growl-1.ogg
+s34, roar6; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/wolf-growl-3.ogg
+hound; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/wolf-hit-1.ogg
+stump; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/wose-die.ogg
+k3, roar3, demon; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/yeti-die.ogg
+ghoul; Lari Nieminen (zookeeper); GPL v2+; https://github.com/wesnoth/wesnoth/blob/HEAD/data/core/sounds/zombie-hit-2.ogg
+
+Flare: Empyrean Campaign, https://github.com/flareteam/flare-game
+gatego; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/empyrean_campaign/soundfx/environment/falling_rocks.ogg
+spider; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/enemies/antlion_critdie.ogg
+centipede; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/enemies/antlion_die.ogg
+centipede, spider; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/enemies/antlion_hit.ogg
+amb6; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/enemies/goblin_ment.ogg
+minotaur; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/enemies/minotaur_critdie.ogg
+gate, deep3; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/environment/cave_wind_loop.ogg
+build3; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/environment/open_fire.ogg
+up3, amb3, amb6, deep3, deep6; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/environment/open_fire_loop.ogg
+raven; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/environment/raven_loop.ogg
+build3, gate, gateup; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/environment/stone_open.ogg
+gateup, gatego; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/environment/teleporter.ogg
+amb3, amb6, deep6; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/environment/wind_loop.ogg
+build3; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/powers/burn.ogg
+up3, build3; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/powers/fireball.ogg
+build3, gatego, gateboss; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/powers/quake.ogg
+gatego; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/powers/teleport.ogg
+raven; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/steps/step_cloth1.ogg
+f61; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/steps/step_leather1.ogg
+f62; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/steps/step_leather2.ogg
+f63; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/steps/step_leather3.ogg
+f31; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/steps/step_metal1.ogg
+f32; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/steps/step_metal2.ogg
+f33; The Flare Team and contributors; CC BY-SA 3.0; https://github.com/flareteam/flare-game/blob/HEAD/mods/fantasycore/soundfx/steps/step_metal3.ogg
+
+MegaGlest, https://github.com/MegaGlest/megaglest-data
+build6; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/axe_thrower_attack1.wav
+up3, build3, up6, build6; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/axe_thrower_attack3.wav
+s62, up6, build6; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/catapult_attack1.wav
+build6; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/catapult_attack2.wav
+build6; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/catapult_hit1.wav
+s62, up6, build6; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/catapult_hit2.wav
+up6, deep6; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/catapult_walk1.wav
+gateboss, golem; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/golem_die2.wav
+up3, build3, build6, golem; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/golem_hit1.wav
+gateboss, golem; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/tech_building_fall3.wav
+up3; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/technician_build1.wav
+up3; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/technician_build2.wav
+up3; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/technician_build3.wav
+up3; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/technician_build4.wav
+up3; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/technician_build5.wav
+up3; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/technician_build6.wav
+up3; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/worker_build1.wav
+up3; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/worker_build2.wav
+up3; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/worker_build3.wav
+up6, build6; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/worker_harvest_wood1.wav
+up6, build6; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/worker_harvest_wood2.wav
+up6, build6; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/commondata/sounds/worker_harvest_wood3.wav
+minotaur; Titus Tscharntke, Philipp Tscharntke; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/factions/indian/units/bull/sounds/bull_die1.wav
+up3; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/factions/magic/units/evil_dragon/sounds/evil_dragon_attack2.wav
+gateboss; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/factions/magic/units/evil_dragon/sounds/evil_dragon_die1.wav
+amb3; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/techs/megapack/factions/magic/units/evil_dragon/sounds/evil_dragon_select1.wav
+amb3; The Glest Team, The MegaGlest Team; CC BY-SA 3.0; https://github.com/MegaGlest/megaglest-data/blob/HEAD/tilesets/hell/sounds/hell.ogg
+
+VSCO 2 Community Edition, https://github.com/sgossner/vsco-2-ce
+build6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/brick_scrape.wav
+s62; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/brick_scrape2.wav
+roar3; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/bubbles.wav
+s32, s63, slime, amb3; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/bubbles2.wav
+s63, slime, amb3, deep3; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/bubbles4.wav
+s33; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/chain_grind.wav
+s33, s310, u3, up3, amb3; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/chain_loop.wav
+s33, up3, build3, deep3; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/chaingrindLoop.wav
+gateup, deep3; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/metal_hit1.wav
+s30, s33, up3, build3; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/metal_hit11.wav
+s33, s38, up3, build3; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/metal_hit14.wav
+gateup; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/metal_hit3.wav
+s30b, up3, build3; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/metal_hit5.wav
+s32, u3, build3, c33, gateup, deep3; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/metal_hit7.wav
+s30c, up3, build3, guard; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Miscellania%20Raw/Misc%201/metal_hit9.wav
+u3, build3, gatego; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/BDrumNewhit_v7_rr1_Sum.wav
+build6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/BDrumNewhit_v7_rr2_Sum.wav
+up6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/Conga-HitN_v2_rr1_Sum.wav
+s37, s69, u6, up6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/Conga-HitN_v3_rr1_Sum.wav
+s37, up6, g6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/Conga-HitN_v3_rr2_Sum.wav
+s60c, s63; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/LogDrumLo_MedM_v2_rr1_Sum.wav
+s60, s61, s62, s66, s68, s610, u6, up6, build6, c61, hit6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/LogDrumLo_MedM_v3_rr1_Sum.wav
+s60b, up6, build6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/LogDrumLo_MedM_v3_rr2_Sum.wav
+up3; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/Ratchet1-Crank_v1_rr1_Sum.wav
+up3; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/Ratchet1-Slow_v1_rr1_Sum.wav
+gate; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/bassdrum_rub3_v1.wav
+gate; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/gongHit_f.wav
+gateup; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/Percussion/gongscrape_mf.wav
+s610, gateboss; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/drums/bass/bdrum_fff_1.wav
+s310; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/drums/bass/bdrum_muted_fff_1.wav
+gateup; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/drums/bass/bdrum_roll1.wav
+s37; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/drums/other/ethnic/giant/EthnicLargeStick_rimshot_1.wav
+s30, s30c, s31, s33, s34, s64, s67, f32, c62, f62, ghoul, amb6, deep6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/drums/other/ethnic/giant/hand/EthnicLargeHand_hit_f_1.wav
+s30b, s34, f31, f33, f61, f63; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/drums/other/ethnic/giant/hand/EthnicLargeHand_hit_f_2.wav
+s37, s69, back6, u6, up6, k3, g6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/drums/other/ethnic/giant/hand/EthnicLargeHand_hit_ff_1.wav
+s38, u3, up3, build3, e6, build6, c31, c32, hit3, ogre, amb6, deep6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/drums/other/ethnic/giant/mallet/EthnicLargeMallet_hit_f_1.wav
+s32, u3, build3, s62, s610, u6, build6, c33, k3, c63, k6, roar6, gateboss, dragon, minotaur, demon; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/drums/other/ethnic/giant/mallet/EthnicLargeMallet_hit_ff_1.wav
+s66; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/drums/other/ethnic/giant/sticks/EthnicLargeSticks_hit_fff_1.wav
+gatego, gateboss; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/varMetal/Gong/gong_hit_ff_hard.wav
+s69; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/varMetal/various/cabasa_1.wav
+s60, up6, build6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/varWood/log_drum/slitdrum0_ff_1.wav
+up6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/varWood/log_drum/slitdrum0_ff_2.wav
+up6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/varWood/log_drum/slitdrum0_mp_1.wav
+s60b, up6, build6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/varWood/log_drum/slitdrum1_ff_1.wav
+up6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/varWood/log_drum/slitdrum1_ff_2.wav
+up6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/varWood/log_drum/slitdrum1_mp_1.wav
+s60c, up6, build6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/varWood/log_drum/slitdrum2_ff_1.wav
+up6, build6; Versilian Studios, Sam Gossner; CC0; https://github.com/sgossner/vsco-2-ce/blob/HEAD/VSCO%201%20Percussion/varWood/log_drum/slitdrum3_ff_1.wav
